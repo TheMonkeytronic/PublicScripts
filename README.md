@@ -4,6 +4,7 @@
 3. rsync in archive mode to nextcloud folder, however the fuck I do this but do it
 
 **PROCESS DESCRIPTION**
+
 To do so, the following needs to be correct:
 ftp_secure has to be made. It's home directory is /srv/ftp/ftp_secure. It doesn't have a home directory.
 The folder "incoming" in /srv/ftp/ftp_secure needs to be made.
