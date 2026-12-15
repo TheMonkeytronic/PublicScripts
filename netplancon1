@@ -1,0 +1,16 @@
+network:
+  version: 2
+  ethernets:
+    ens18:
+      dhcp4: false
+      dhcp6: false
+      match:
+        macaddress: bc:24:11:2c:ab:6e
+      addresses:
+        - 10.10.126.201/16
+      routes:
+        - to: default
+          via: 10.10.10.10
+      nameservers:
+         addresses:
+          - 8.8.8.8
