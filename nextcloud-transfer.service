@@ -1,0 +1,17 @@
+# This .service unit is for nextloud-transfer. It belongs in /etc/systemd/system aka its path should be /etc/systemd/system/nextcloud-transfer.service
+# Source of Script: github.com/TheMonkeytronic/PublicScripts
+# Remember: You need to install rsync first on minimized systems. sudo apt install rsync -y
+[Unit]
+Description=Nextcloud Transfer for copying files from vsftpd to Nextcloud via Buffer
+After=network.target
+
+[Service]
+Type=simple
+User=nextcloud-transfer
+Group=nextcloud-transfer  
+ExecStart=/bin/bash -c 'while true; do "rsync -a --ignore-existing /srv/ftp/ftp_secure/incoming/* /srv/nextcloud-transfer" ; sleep 1; done
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
