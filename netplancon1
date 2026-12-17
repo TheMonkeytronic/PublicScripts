@@ -6,6 +6,7 @@ network:
       dhcp6: false
       match:
         macaddress: bc:24:11:2c:ab:6e
+        set-name: ens18
       addresses:
         - 10.10.126.201/16
       routes:
